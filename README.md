@@ -14,3 +14,6 @@ Páginas necessárias & regras de uso :
 8. Sair do grupo de listas: haverá uma mensagem de confirmação para sair do grupo, e se caso você for administrador seu cargo passará para o próximo usuário da lista.
 9. o administrador pode: remover e adicionar usuários as equipes,
 10. Lista de amigos: todos os usuários adicionados as listas podem entrar na sua lista de amigos
+
+wireframe:
+<img width="11290" height="4686" alt="image" src="https://github.com/user-attachments/assets/734661ef-570e-4a0d-97fb-8fc5065f1634" />
