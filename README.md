@@ -17,3 +17,11 @@ Páginas necessárias & regras de uso :
 
 wireframe:
 <img width="11290" height="4686" alt="image" src="https://github.com/user-attachments/assets/734661ef-570e-4a0d-97fb-8fc5065f1634" />
+
+
+Ideias:
+-guardar avaliação/feedbacks do usuario
+-linkar conta do google e puxar datas de aniversário.
+
+tela login:
+<img width="11290" height="4686" alt="image" src="prints/tela-login.jpeg"/>
