@@ -20,8 +20,31 @@
     background-position: right center;
 }
 
+.botao-voltar {
+    position: fixed;
+    left: 0px;
+    bottom: 0;
+    width: 90px;
+    height: 10%;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #eba271;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(228, 36, 36, 0.1);
+}
+
+.botao-voltar:hover {
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #ffffff;
+    transition: 0.5s;
+}
+
 .conteiner{
-    width: 420px;
+    width: 420px; /*largura*/
     background-color: transparent;
     border: 2px solid rgba(255, 255, 255, .2);
     border-radius: 10px;
@@ -81,6 +104,9 @@
 /*
 
 margin & padding
+
+padding: espaço dentro da borda.
+margin: espaço fora da borda, afastando o elemento dos outros.
 
 1 valor - margin: 20px -todos os lados
 2 valores - margin: 20px 30px - em cima e embaixo dos lados
@@ -146,18 +172,17 @@ margin & padding
     --gold-color: #FFD166;       /* Ouro Brilhante */
     --mint-color: #48CAE4;       /* Menta Fresco */
     --lilac-color: #9D4EDD;      /* Lilás Suave */
-    --background-color: #FDFBF7; /* Off-white */
-    --surface-color: #F4F1EA;    /* Areia Suave */
+    --background-color: #6a7eeb; /* Off-white */
+    --surface-color: #FDFBF7;    /* Areia Suave */
     --text-color: #282D42;       /* Cinza Escuro */
 }
-
 
 .pagina-inicio {
     margin: 0;
     padding: 0;
     font-family: "Poppins", sans-serif;
-    background-color: var(--text-color)
-
+    background-color: var(--background-color);
+    transition: background-color 0.5s ease;
 }
 
 .menu-lateral {
@@ -166,14 +191,106 @@ margin & padding
     top: 0;
     width: -300px;
     height: 100%;
-    background-color: var(--background-color);
-    z-index: 99;
+    background-color: var(--primary-color);
+    z-index: 5;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    transition: left 0.5s ease;
+}
+
+.menu-lateral.ativo {
+    left: 0;
 }
 
 .menu-lateral ul {
     list-style-type: none;
-    padding 0;
+    padding: 0;
     margin-top: 60px;
     
 }
+
+.menu-lateral ul li {
+    padding: 15px 30px; /*15px em cima e embaixo e 30px dos lados*/
+}
+
+/*
+padding: espaço entre a borda e o conteúdo.
+margin: espaço do lado de fora de um elemento.
+gap: espaço entre os filhos, definido no pai.
+*/
+
+.menu-lateral ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-lateral ul li a i {
+    font-size: 24px;
+}
+
+.menu-lateral ul li:hover {
+    background-color: var(--mint-color);
+}
+.menu-lateral ul li a i:hover {
+    transform: translateX(5px)rotate(5deg);
+}
+
+.botao-menu {
+    background-color: var(--primary-color);
+    position: fixed;
+    left:20px;
+    top: 20px;
+    z-index: 6; /*posição que o item vai ficar*/
+    border-radius: 5px;
+    font-size: 24px;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: var(--text-color);
+    transition: left 0.5s ease, background-color 0.5s ease;
+}
+
+.botao-menu:hover {
+    background-color: var(--surface-color);
+}
+
+.botao-menu.ativo {
+    left: 200px;
+}
+
+.conteudo {
+    margin-left: 80px;
+    padding: 40px;
+    color: var(--surface-color);
+    transition: 0.5s ease;
+}
+
+.conteudo.ativo {
+    margin-left: 260px;
+    background-color: var(--text-color);
+    color: var(--background-color);
+}
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 4;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+
+}
+
+.background.ativo{
+    opacity: 1;
+    visibility: visible;
+}
+
+

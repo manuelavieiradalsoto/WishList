@@ -16,5 +16,12 @@ Páginas necessárias & regras de uso :
 10. Lista de amigos: todos os usuários adicionados as listas podem entrar na sua lista de amigos
 
 wireframe:
-<img width="17285" height="8336" alt="image" src="https://github.com/user-attachments/assets/518a5cf6-0050-4872-9dcf-d1c4a1a07822" />
 
+<img width="11290" height="4686" alt="image" src="https://github.com/user-attachments/assets/734661ef-570e-4a0d-97fb-8fc5065f1634" />
+
+Ideias:
+-guardar avaliação/feedbacks do usuario
+-linkar conta do google e puxar datas de aniversário.
+
+tela login:
+<img width="11290" height="4686" alt="image" src="prints/tela-login.jpeg"/>
